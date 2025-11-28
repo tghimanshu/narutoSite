@@ -1,3 +1,14 @@
+/*
+ * @file styles.css
+ * @description Main stylesheet for the Naruto themed website.
+ * Includes styles for:
+ * - Responsive layout
+ * - Header with animated banner
+ * - Character grid display
+ * - Information sections
+ * - Media queries for mobile and tablet devices
+ */
+
 * {
   margin: 0;
   padding: 0;
